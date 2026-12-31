@@ -26,7 +26,7 @@ chapter: false
 
 &emsp; **Internship Duration:** 16 October 2026 – 31 December 2026
 
-![Your avatar](/fcj-workshop-template/images/avatar.jpeg)
+![Your avatar](/nguyenhuyhoang-fcj-workshop-template-main/images/avatar.jpeg)
 
 
 
