@@ -1,0 +1,11 @@
+# Hugo
+public/
+resources/_gen/
+.hugo_build.lock
+
+# Operating system
+Thumbs.db
+.DS_Store
+
+# VS Code
+.vscode/
