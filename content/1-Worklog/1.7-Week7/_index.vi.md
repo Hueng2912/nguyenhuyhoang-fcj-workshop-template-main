@@ -24,8 +24,8 @@ Chuẩn bị dữ liệu vải mẫu và tài liệu cơ sở dữ liệu hỗ t
 
 Trong tuần này, nhóm tôi đã tìm kiếm các số liệu của các loại vải để có thể lấy các số liệu đó để có thể rèn luyện cho con AI có các số liệu đó để khi khách hàng hỏi về các loại vải đó thì AI của chúng tôi có được các thông tin và số liệu của loại vải đó. Sau đây là các số liệu cơ bản mà nhóm kiếm được và sử dụng:
 
-![Cloth's Data Photo 1](/fcj-workshop-template/images/Cloth1.jpeg)
-![Cloth's Data Photo 2](/fcj-workshop-template/images/Cloth2.jpeg)
-![Cloth's Data Photo 3](/fcj-workshop-template/images/Cloth3.jpeg)
+![Cloth's Data Photo 1](/nguyenhuyhoang-fcj-workshop-template-main/images/Cloth1.jpeg)
+![Cloth's Data Photo 2](/nguyenhuyhoang-fcj-workshop-template-main/images/Cloth2.jpeg)
+![Cloth's Data Photo 3](/nguyenhuyhoang-fcj-workshop-template-main/images/Cloth3.jpeg)
 
 Tuần này nhóm tôi đã bắt đầu làm và lên trước một số dữ liệu để khi rèn cho con AI nó sẽ dễ dàng hơn.  

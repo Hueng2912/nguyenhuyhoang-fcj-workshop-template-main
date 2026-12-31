@@ -23,8 +23,8 @@ Nắm quy trình dự án, chuẩn hóa dữ liệu đầu vào và hoàn thiệ
 
 Trong tuần làm việc này, mình đã bám sát tiến độ nhóm và hoàn thành các đầu mục trọng tâm đúng hạn. Đầu tuần mình chủ động quan sát cách triển khai của các thành viên để nắm quy trình, sau đó rà soát và xác thực dữ liệu trước khi đưa vào dự án. Giữa tuần, qua buổi trao đổi trực tiếp tại công ty với trưởng nhóm, mình đã cập nhật và chỉnh sửa danh sách tình huống phục vụ kiểm thử AI, đồng thời đóng góp thêm ý tưởng UI cho giao diện web khi triển khai mô hình. Cuối tuần, bộ test case đã được trưởng nhóm duyệt và tiếp thu góp ý để sẵn sàng đưa vào kiểm thử thực tế.
 
-![Test Cases Photo 1](/fcj-workshop-template/images/testcase1.jpeg)
-![Test Cases Photo 2](/fcj-workshop-template/images/testcase2.jpeg)
-![Test Cases Photo 3](/fcj-workshop-template/images/testcase3.jpeg)
-![Test Cases Photo 4](/fcj-workshop-template/images/testcase4.jpeg)
-![Test Cases Photo 5](/fcj-workshop-template/images/testcase5.jpeg)
+![Test Cases Photo 1](/nguyenhuyhoang-fcj-workshop-template-main/images/testcase1.jpeg)
+![Test Cases Photo 2](/nguyenhuyhoang-fcj-workshop-template-main/images/testcase2.jpeg)
+![Test Cases Photo 3](/nguyenhuyhoang-fcj-workshop-template-main/images/testcase3.jpeg)
+![Test Cases Photo 4](/nguyenhuyhoang-fcj-workshop-template-main/images/testcase4.jpeg)
+![Test Cases Photo 5](/nguyenhuyhoang-fcj-workshop-template-main/images/testcase5.jpeg)

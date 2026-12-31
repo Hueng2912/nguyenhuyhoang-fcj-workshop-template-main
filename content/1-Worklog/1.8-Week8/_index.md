@@ -23,8 +23,8 @@ Understand the project workflow, standardize input data, and finalize the test c
 
 Throughout this week, I stayed aligned with the team’s progress and completed all key tasks on schedule. Early in the week, I took the initiative to observe how other team members executed their tasks to better understand the workflow; I then reviewed and verified data before incorporating it into the project. Mid-week, during an in-person meeting at the office with the team lead, I updated and refined the list of scenarios for AI testing and contributed UI ideas for the web interface used during model deployment. By the end of the week, the test case suite had been approved by the team lead, and I incorporated their feedback to ensure it was ready for actual testing.
 
-![Test Cases Photo 1](/fcj-workshop-template/images/testcase1.jpeg)
-![Test Cases Photo 2](/fcj-workshop-template/images/testcase2.jpeg)
-![Test Cases Photo 3](/fcj-workshop-template/images/testcase3.jpeg)
-![Test Cases Photo 4](/fcj-workshop-template/images/testcase4.jpeg)
-![Test Cases Photo 5](/fcj-workshop-template/images/testcase5.jpeg)
+![Test Cases Photo 1](/nguyenhuyhoang-fcj-workshop-template-main/images/testcase1.jpeg)
+![Test Cases Photo 2](/nguyenhuyhoang-fcj-workshop-template-main/images/testcase2.jpeg)
+![Test Cases Photo 3](/nguyenhuyhoang-fcj-workshop-template-main/images/testcase3.jpeg)
+![Test Cases Photo 4](/nguyenhuyhoang-fcj-workshop-template-main/images/testcase4.jpeg)
+![Test Cases Photo 5](/nguyenhuyhoang-fcj-workshop-template-main/images/testcase5.jpeg)

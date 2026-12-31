@@ -23,16 +23,8 @@ Study the intent-extraction component, refine the prompt list and output fields,
 
 This week, our team gathered data on various types of fabrics to train our AI. This ensures that when customers inquire about these fabrics, the AI ​​can provide the relevant information and specifications. Below are the fundamental data points that our team has collected and utilized:
 
-![Cloth's Data Photo 1](/fcj-workshop-template/images/Cloth1.jpeg)
-![Cloth's Data Photo 2](/fcj-workshop-template/images/Cloth2.jpeg)
-![Cloth's Data Photo 3](/fcj-workshop-template/images/Cloth3.jpeg)
-
-After conducting research and holding discussions with the team, I returned to my primary task: testing the AI. While waiting for the other team members to continue training the AI, I drafted 100 test cases a set I would later use to evaluate the AI ​​once it reached a more complete state.
-
-![Test Cases Photo 1](/fcj-workshop-template/images/testcase1.jpeg)
-![Test Cases Photo 2](/fcj-workshop-template/images/testcase2.jpeg)
-![Test Cases Photo 3](/fcj-workshop-template/images/testcase3.jpeg)
-![Test Cases Photo 4](/fcj-workshop-template/images/testcase4.jpeg)
-![Test Cases Photo 5](/fcj-workshop-template/images/testcase5.jpeg)
+![Cloth's Data Photo 1](/nguyenhuyhoang-fcj-workshop-template-main/images/Cloth1.jpeg)
+![Cloth's Data Photo 2](/nguyenhuyhoang-fcj-workshop-template-main/images/Cloth2.jpeg)
+![Cloth's Data Photo 3](/nguyenhuyhoang-fcj-workshop-template-main/images/Cloth3.jpeg)
 
 This week, our team began working on and preparing some data in advance to make the process of training the AI ​​easier.
