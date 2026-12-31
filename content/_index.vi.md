@@ -26,7 +26,7 @@ chapter: false
 
 &emsp; **Thời gian thực tập:** 16/10/2026 – 31/12/2026
 
-![Ảnh đại diện của bạn](/fcj-workshop-template/images/avatar.jpeg)
+![Ảnh đại diện của bạn](/nguyenhuyhoang-fcj-workshop-template-main/images/avatar.jpeg)
 
 
 
