@@ -82,4 +82,4 @@ pre: " <b> 4.2. </b> "
 - Kết nối cộng đồng: Giao lưu trực tiếp với Mentor/Admin FCAJ và mở rộng mạng lưới bạn bè cùng đam mê công nghệ.
 
 #### Một số hình ảnh khi tham gia sự kiện
-![Event Photo 2](../../images/12-12.jpg)
+![Event Photo 2](/nguyenhuyhoang-fcj-workshop-template-main/images/12-12.jpg)

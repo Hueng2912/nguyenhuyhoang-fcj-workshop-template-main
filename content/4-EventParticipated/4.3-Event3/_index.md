@@ -81,5 +81,5 @@ Three critical capabilities (illustrated by a single-item refund feature: $20 on
 - **Personal takeaway:** Tomorrow's engineers may write less code, but they must decide more about what to build, direct how it is built, and take full ownership of the delivered outcome.
 
 #### Some event photos
-![Event Photo 3](../../images/19-12.jpg)
+![Event Photo 3](/nguyenhuyhoang-fcj-workshop-template-main/images/19-12.jpg)
 

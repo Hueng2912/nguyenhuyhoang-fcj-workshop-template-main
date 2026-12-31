@@ -83,5 +83,5 @@ Ba năng lực quan trọng (minh họa bằng tính năng hoàn tiền một m�
 
 #### Một số hình ảnh khi tham gia sự kiện
 
-![Event Photo 3](../../images/19-12.jpg)
+![Event Photo 3](/nguyenhuyhoang-fcj-workshop-template-main/images/19-12.jpg)
 

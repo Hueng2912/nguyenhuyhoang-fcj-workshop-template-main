@@ -130,5 +130,5 @@ Participated in an engaging technical Q&A on token optimization, memory cleanup,
 Realized the importance of not only building strong technical skills, but also proactively networking, asking questions confidently, and continuously updating knowledge—especially around early cost optimization and security—to stay sharp on the cloud journey.
 
 #### Some event photos
-![Event Photo 1](../../images/24-10.jpg)
+![Event Photo 1](/nguyenhuyhoang-fcj-workshop-template-main/images/24-10.jpg)
 

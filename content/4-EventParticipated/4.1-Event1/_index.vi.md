@@ -124,5 +124,5 @@ Nhận thấy tầm quan trọng của việc không chỉ giỏi kỹ thuật m
 
 #### Một số hình ảnh khi tham gia sự kiện
 
-![Event Photo 1](../../images/24-10.jpg)
+![Event Photo 1](/nguyenhuyhoang-fcj-workshop-template-main/images/24-10.jpg)
 

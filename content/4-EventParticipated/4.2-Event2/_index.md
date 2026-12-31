@@ -82,4 +82,4 @@ Participating in the CloudOps event (12/12) provided many practical enterprise p
 
 #### Event Photos
 
-![Event Photo 2](../../images/12-12.jpg)
+![Event Photo 2](/nguyenhuyhoang-fcj-workshop-template-main/images/12-12.jpg)
